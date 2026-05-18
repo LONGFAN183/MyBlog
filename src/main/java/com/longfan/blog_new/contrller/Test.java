@@ -14,6 +14,7 @@ public class Test {
     @ResponseBody
     @RequestMapping("/test")
     public String test(){
+        System.out.println("kshjfh");
         return "hjsdjh";
     }
 }
